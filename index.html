@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Competitive Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="quiz-card">
+      <div class="top-bar">
+        <div>
+          <p class="eyebrow">Competitive Quiz</p>
+          <h1>Brain Battle</h1>
+        </div>
+        <div class="score-pill">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+
+      <section id="start-screen" class="screen active">
+        <div class="intro">
+          <p class="badge">15 Questions - Instant scoring - Fresh rounds</p>
+          <h2>Test your speed and knowledge.</h2>
+          <p>Answer every question, move back when you need to review, or start a new quiz to get a different set of questions.</p>
+          <button id="start-btn" class="primary-btn">Start Quiz</button>
+        </div>
+      </section>
+
+      <section id="quiz-screen" class="screen">
+        <div class="status-row">
+          <p id="question-count">Question 1 of 15</p>
+          <p id="answered-count">Answered 0/15</p>
+        </div>
+
+        <div class="progress-track" aria-label="Quiz progress">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <article class="question-panel">
+          <p id="category" class="category">General Knowledge</p>
+          <h2 id="question-text">Question text</h2>
+          <div id="options" class="options"></div>
+        </article>
+
+        <div class="controls">
+          <button id="prev-btn" class="secondary-btn">Previous</button>
+          <button id="quit-btn" class="danger-btn">Quit</button>
+          <button id="next-btn" class="primary-btn">Next</button>
+        </div>
+      </section>
+
+      <section id="result-screen" class="screen">
+        <div class="result-box">
+          <p class="badge">Quiz Complete</p>
+          <h2 id="result-title">Great game!</h2>
+          <p id="result-message">You scored 0 out of 15.</p>
+          <div class="result-stats">
+            <div>
+              <span>Correct</span>
+              <strong id="correct-total">0</strong>
+            </div>
+            <div>
+              <span>Accuracy</span>
+              <strong id="accuracy">0%</strong>
+            </div>
+            <div>
+              <span>Questions</span>
+              <strong>15</strong>
+            </div>
+          </div>
+          <div class="result-actions">
+            <button id="restart-btn" class="secondary-btn">Restart</button>
+            <button id="new-quiz-btn" class="primary-btn">New Quiz</button>
+          </div>
+          <div class="answer-review">
+            <h3>Correct Answers</h3>
+            <div id="answer-list" class="answer-list"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
